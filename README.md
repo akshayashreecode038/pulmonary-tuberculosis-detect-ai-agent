@@ -219,6 +219,8 @@ This project demonstrates practical applications of:
 Screenshots <img width="1892" height="1005" alt="Screenshot 2026-10-16 164953" src="https://github.com/user-attachments/assets/0b000777-9d98-4132-8288-049e85e78e9b" /><img width="1892" height="1031" alt="Screenshot 2026-10-13 090055" src="https://github.com/user-attachments/assets/cdf377dd-5e68-492e-821a-8565eb1db5b8" />
 <img width="1598" height="845" alt="Screenshot 2026-10-13 090407" src="https://github.com/user-attachments/assets/336d635a-426f-4c2c-84cd-289078ab6341" />
 <img width="1906" height="1037" alt="Screenshot 2026-10-13 095249" src="https://github.com/user-attachments/assets/6c6c360a-cb33-48b9-938b-da0c2b0fe1c1" />
+<img width="575" height="240" alt="Screenshot 2026-10-16 165036" src="https://github.com/user-attachments/assets/1409ab7d-fd77-48ec-8c5d-64418c1c8ff9" />
+
 
 
 ## 🚀 Future Enhancements
